@@ -16,7 +16,7 @@ Seluruh rancangan antarmuka dan pengalaman pengguna Ejakmakan dapat dilihat mela
 
 - **Design Tool:** Figma
 - **Platform:** Android dan iOS
-- **Design Reference:** [Ejakmakan – Figma Design](https://www.figma.com/design/QfoxA3XmtHH776m97ERqD9/Untitled?node-id=0-1&t=veKPYPreFjZqLaem-0)
+- **Design Reference:** [Ejakmakan – Figma Design](https://www.figma.com/design/u8BZWEcEZo6zR69zmNqIKr/Untitled?m=auto&t=DPEJZw6nJGRjMPPK-6)
 
 ---
 
@@ -494,7 +494,7 @@ Ejakmakan dikembangkan sebagai aplikasi mobile lintas platform menggunakan React
 ## 🔗 Repository & Referensi
 
 - **GitHub Repository:** [Ejakmakan App](https://github.com/rezajauhari555-code/ejakmakanapp)
-- **Figma Design:** [Ejakmakan – Figma Design](https://www.figma.com/design/QfoxA3XmtHH776m97ERqD9/Untitled?node-id=0-1&t=veKPYPreFjZqLaem-0)
+- **Figma Design:** [Ejakmakan – Figma Design](https://www.figma.com/design/u8BZWEcEZo6zR69zmNqIKr/Untitled?m=auto&t=DPEJZw6nJGRjMPPK-6)
 
 ---
 
