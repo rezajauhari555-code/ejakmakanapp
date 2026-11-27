@@ -4,9 +4,9 @@
 
 Aplikasi ini dikembangkan menggunakan **React Native, Expo SDK 58, dan TypeScript** untuk frontend, serta **Node.js dan Express.js 5** untuk backend REST API.
 
-\<p align="center">   \<a href="[https://www.figma.com/design/QfoxA3XmtHH776m97ERqD9/Untitled?node-id=0-1&t=veKPYPreFjZqLaem-0](https://www.figma.com/design/QfoxA3XmtHH776m97ERqD9/Untitled?node-id=0-1\&t=veKPYPreFjZqLaem-0)">     🎨 View UI/UX Design – Figma   \</a> \</p>
+[🎨 View UI/UX Design – Figma](https://www.figma.com/design/QfoxA3XmtHH776m97ERqD9/Untitled?node-id=0-1&t=veKPYPreFjZqLaem-0)
 
-\<p align="center">   \<a href="[https://github.com/rezajauhari555-code/ejakmakanapp](https://github.com/rezajauhari555-code/ejakmakanapp)">GitHub Repository\</a> \</p>
+[GitHub Repository](https://github.com/rezajauhari555-code/ejakmakanapp)
 
 ---
 
@@ -498,6 +498,4 @@ Ejakmakan dikembangkan sebagai aplikasi mobile lintas platform menggunakan React
 
 ---
 
-\<p align="center">
-&#x20; \<b>🍽️ Ejakmakan – Explore Your Taste, Discover Your Place.\</b>
-\</p>
+**🍽️ Ejakmakan – Explore Your Taste, Discover Your Place.**
