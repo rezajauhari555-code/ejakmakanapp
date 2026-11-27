@@ -491,11 +491,4 @@ Ejakmakan dikembangkan sebagai aplikasi mobile lintas platform menggunakan React
 
 ---
 
-## 🔗 Repository & Referensi
-
-- **GitHub Repository:** [Ejakmakan App](https://github.com/rezajauhari555-code/ejakmakanapp)
-- **Figma Design:** [Ejakmakan – Figma Design](https://www.figma.com/design/u8BZWEcEZo6zR69zmNqIKr/Untitled?m=auto&t=DPEJZw6nJGRjMPPK-6)
-
----
-
 **🍽️ Ejakmakan – Explore Your Taste, Discover Your Place.**
